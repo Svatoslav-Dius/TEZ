@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="ua">
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    {% block head %}{% endblock %}
+    <link rel="stylesheet" href="{{ url_for('static', filename='css/main.css') }}">
+    <title>{% block title %}{% endblock %}</title>
+</head>
+<body>
+    <div class="top-menu">
+        <img width="150" src="{{ url_for('static', filename='img/TEZ-LOGO-white12.png') }}">
+        <nav>
+            <a href="/">ГОЛОВНА</a>
+            <a href="/product">ПРОДУКЦІЯ</a>
+            <a href="/blog">БЛОГ</a>
+            <a href="/about_us">ПРО НАС</a>
+            <a href="/contacts">КОНТАКТИ</a>
+        </nav>
+    </div>
+    {% block body %}{% endblock %}
+    <div class="footer">
+        <div class="footer__logo">
+            <img src="{{ url_for('static', filename='img/TEZ-LOGO-white12.png') }}">
+        </div>
+        <div class="footer__product">
+            <h2><a class="-dec" href="/product">Продукція</a></h2>
+            <p>Виготовляємо обладнання та комплектуючі для систем вентиляції, димовидалення, аспірації, димоходи, стандартні та нестандартні вироби з чорного металу та нержавіючої сталі</p>
+        </div>
+        <div class="footer__address">
+            <h2>Адреса</h2>
+            <p>Україна, Львівська обл., м. Пустомити, вул Глинська, 54</p>
+        </div>
+        <div class="footer__contact-us">
+            <h2>Зв'язатись з нами</h2>
+            <p>Тел: <br>
+                <a class="-dec" href="tel:+380679997955">+38(067)999–79–55</a> <br>
+                <a class="-dec" href="tel:+380322278986">+38(032)227–89–86</a> <br>
+                <a class="-dec" href="tel:+380676720596">+38(067)672–05–96</a> <br>
+                Email:
+                <a class="-dec" href="mailto:info@tez.com.ua">info@tez.com.ua</a>
+            </p>
+        </div>
+    </div>
+    {% block after_footer %}{% endblock %}
+</body>
+</html>

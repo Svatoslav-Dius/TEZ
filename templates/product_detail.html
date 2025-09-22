@@ -1,0 +1,47 @@
+{% extends 'base.html' %}
+
+{% block title %}
+{{ equipment[1] }} - ТЕЗ
+{% endblock %}
+
+{% block body %}
+
+
+
+<div class="product-detail-body">
+    <div class="primary-container">
+        <div class="product-detail">
+            <img src="{{ url_for('static', filename='uploads/' ~ equipment[3]) }}" alt="{{ equipment[1] }}">
+            <div class="product-detail-text">
+                <h1 class="primary-title">{{ equipment[1] }}</h1><br>
+                <h4 class="primary-title">Опис</h4>
+                <p>{{ equipment[2] }}</p>
+                <div class="blank-button">
+                    <a href="{{ url_for('product') }}" class="back-link">Назад до продукції</a>
+                    <a href="{{ url_for('contacts') }}" class="back-link" target="_blank">Залишити заявку</a>
+                </div>
+                
+            </div>
+        </div>
+        
+        
+
+        
+        <!-- <h2>{{ equipment[1] }}</h2> -->
+        
+    </div>
+
+
+    <!-- <div class="product-detail">
+        
+    </div> -->
+</div>
+    
+
+
+<div class="after-footer"></div>
+{% endblock %}
+
+{% block after_footer %}
+<div class="after-footer"></div>
+{% endblock %}

@@ -1,0 +1,41 @@
+{% extends 'base.html' %}
+
+{% block title %}
+Продукція виробництва ТЕЗ
+{% endblock %}
+
+{% block body %}
+<div class="product-body">
+    <div class="primary-container">
+        <h1 class="primary-title">Продукція</h1>
+    
+        <form class="filter-form" method="GET" action="{{ url_for('product') }}">
+            <label for="category">Категорія:</label>
+            <select id="category" name="category">
+                <option value="">Всі категорії</option>
+                {% for category in categories %}
+                <option value="{{ category[0] }}" {% if selected_category == category[0] %}selected{% endif %}>
+                    {{ category[1] }}
+                </option>
+                {% endfor %}
+            </select>
+            <input type="submit" value="Фільтрувати">
+        </form>
+    
+        <div class="product-block">
+            {% for item in equipment %}
+            <div class="product-card" onclick="window.location.href='{{ url_for('product_detail', id=item[0]) }}'">
+                <img src="{{ url_for('static', filename='uploads/' ~ item[3]) }}" alt="{{ item[1] }}">
+                <h3>{{ item[1] }}</h3>
+            </div>
+            {% endfor %}
+        </div>
+    </div>
+</div>
+
+<div class="after-footer-product"></div>
+{% endblock %}
+
+{% block after_footer %}
+<div class="after-footer-product"></div>
+{% endblock %}

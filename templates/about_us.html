@@ -1,0 +1,31 @@
+{% extends 'base.html' %}
+
+{% block title %}
+Про ТЕЗ
+{% endblock %}
+
+{% block body %}
+
+<div class="primary-container">
+    <div class="about-us1__main">
+        <h1 class="primary-title">Про нас</h1>
+        <p>Товариство з обмеженою відповідальністю «Технологічно-Експериментальний завод» (ТзОВ «ТЕЗ», TEZ™) створено у 2004 році і на сьогодні є одним з найбільших виробників комплектуючих та обладнання для систем вентиляції та кондиціювання повітря в західному регіоні України.</p><br>
+        <p>Завдяки сучасним технологіям, разом із загальним переліком продукції для систем вентиляції, ТзОВ «ТЕЗ» налагодив виробництво усього спектру продукції вентиляційних систем, систем димовидалення, димохідних систем, аспіраційних систем та протипожежного захисту – вогнезатримуючі (протипожежні) клапани, клапани димові (димовидалення).</p>
+    </div>
+    <div class="about-us1__img">
+        <img src="{{ url_for('static', filename='img/img_about1.jpg') }}" alt="">
+        <img src="{{ url_for('static', filename='img/img_about2.jpg') }}" alt="">
+        <img src="{{ url_for('static', filename='img/img_about3.jpg') }}" alt="">
+    </div>
+    
+
+</div>
+
+
+
+<div class="after-footer"></div>
+{% endblock %}
+
+{% block after_footer %}
+<div class="after-footer"></div>
+{% endblock %}

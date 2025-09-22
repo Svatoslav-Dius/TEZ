@@ -1,0 +1,61 @@
+{% extends 'base.html' %}
+
+{% block title %}
+Контакти - ТЕЗ
+{% endblock %}
+
+{% block body %}
+
+<div class="contacts-block">
+    <div class="map">
+        <iframe
+        src="https://www.google.com/maps/embed?pb=!1m14!1m8!1m3!1d5157.028052679656!2d23.887208108428936!3d49.73877127817068!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x473ae59f1bc58f79%3A0xc126b6be3ad33a0c!2z0KLQtdGF0L3QvtC70L7Qs9GW0YfQvdC-LdCV0LrRgdC_0LXRgNC40LzQtdC90YLQsNC70YzQvdC40Lkg0JfQsNCy0L7QtCAo0KLQt9Ce0JIgwqvQotCV0JfCuyk!5e0!3m2!1suk!2sua!4v1716215752594!5m2!1suk!2sua"
+        width="510" height="410" style="border:0;" allowfullscreen="" loading="lazy"
+        referrerpolicy="no-referrer-when-downgrade"></iframe>
+    </div>
+    <div class="vertical-line"></div>
+    <div class="contacts-info">
+        <h1>Контакти</h1>
+        <p>ТзОВ «ТЕЗ»<br>
+        Адреса: Україна, Львівська обл., м. Пустомити, вул. Глинська, 54</p><br>
+        Тел:
+        <a class="-dec" href="tel:+380679997955">+38(067)999–79–55</a> <br>
+        <a class="-dec" href="tel:+380322278986">+38(032)227–89–86</a> <br>
+        <a class="-dec" href="tel:+380676720596">+38(067)672–05–96</a> <br>
+        Email:
+        <a class="-dec" href="mailto:info@tez.com.ua">info@tez.com.ua</a>
+        </div>
+        
+    </div>
+</div>
+<div class="body-feedback-form">
+    <div class="feedback-form">
+        <h1>Зв'яжіться з нами</h1>
+        <form action="{{ url_for('send_email') }}" method="post">
+            <div class="form-group">
+                <label for="name">Ім'я:</label>
+                <input type="text" id="name" name="name" required>
+            </div>
+            <div class="form-group">
+                <label for="email">Електронна пошта:</label>
+                <input type="email" id="email" name="email" required>
+            </div>
+            <div class="form-group">
+                <label for="message">Повідомлення:</label>
+                <textarea id="message" name="message" required></textarea>
+            </div>
+            <button type="submit">Відправити</button>
+        </form>
+    </div>
+</div>
+
+
+
+
+
+<div class="after-footer"></div>
+{% endblock %}
+
+{% block after_footer %}
+<div class="after-footer"></div>
+{% endblock %}

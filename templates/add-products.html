@@ -1,0 +1,56 @@
+{% extends 'base.html' %}
+
+{% block title %}
+ТЕЗ - додати новий продукт
+{% endblock %}
+
+{% block body %}
+
+<!-- <div class="primary-container"> -->
+    <!-- <h1 class="primary-title">Додати нове обладнання</h1> -->
+    <div class="body-form-add-equipment">
+        <div class="form-add-equipment">
+            <h2>Додати нове обладнання</h2>
+            <form action="{{ url_for('add_equipment') }}" method="post" enctype="multipart/form-data">
+                <div class="form-group">
+                    <label for="name">Назва обладнання</label>
+                    <input type="text" id="name" name="name" required>
+                </div>
+                <div class="form-group">
+                    <label for="image">Зображення</label>
+                    <input type="file" id="image" name="image" accept="image/*" required>
+                </div>
+                <div class="form-group">
+                    <label for="description">Опис</label>
+                    <textarea id="description" name="description" required></textarea>
+                </div>
+                <div class="form-group">
+                    <label for="category">Категорія:</label>
+                    <select id="category" name="category" required>
+                        {% for category in categories %}
+                        <option value="{{ category[0] }}">{{ category[1] }}</option>
+                        {% endfor %}
+                    </select>
+                </div>
+                
+                <div class="form-group">
+                    <button type="submit">Додати обладнання</button>
+                </div>
+            </form>
+        </div>
+    </div>
+    
+
+
+
+
+
+    
+<!-- </div> -->
+
+<div class="after-footer"></div>
+{% endblock %}
+
+{% block after_footer %}
+<div class="after-footer"></div>
+{% endblock %}

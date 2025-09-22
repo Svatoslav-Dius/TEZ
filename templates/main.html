@@ -1,0 +1,115 @@
+{% extends 'base.html' %}
+
+{% block head %}
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.css" />
+{% endblock %}
+
+{% block title %}
+ТЕЗ - Головна сторінка
+{% endblock %}
+
+{% block body %}
+
+<div class="image-slider swiper-container">
+    <div class="image-slider__wrapper swiper-wrapper">
+        <div class="image-slider__slide swiper-slide">
+            <div class="image-slider__image">
+                <img src="{{ url_for('static', filename='img/ventylyatsiya-fon.png') }}" />
+            </div>
+        </div>
+        <div class="image-slider__slide swiper-slide">
+            <div class="image-slider__image">
+                <img src="{{ url_for('static', filename='img/try-vytyazni-zonty.png') }}" />
+            </div>
+        </div>
+        <div class="image-slider__slide swiper-slide">
+            <div class="image-slider__image">
+                <img src="{{ url_for('static', filename='img/leonardo_diffusion_xl_8_plain.jpg') }}" />
+            </div>
+        </div>
+        <div class="image-slider__slide swiper-slide">
+            <div class="image-slider__image">
+                <img src="{{ url_for('static', filename='img/Dymohidni_systemy.png') }}" />
+            </div>
+        </div>
+        <div class="image-slider__slide swiper-slide">
+            <div class="image-slider__image">
+                <img src="{{ url_for('static', filename='img/try-ventylyatsii.png') }}" />
+            </div>
+        </div>
+    </div>
+</div>
+<div class="swiper-button-prev"></div>
+<div class="swiper-button-next"></div>
+<div class="swiper-pagination"></div>
+
+
+<script src="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.js"></script>
+<script src="/static/js/script.js"></script>
+
+<h1 class="primary-title main-title">Ми пропонуємо</h1>
+
+<div class="booklet-five">
+    <div class="booklet-photo-card">
+        <img src="{{ url_for('static', filename='img/brooklet-photo-cards/img_0088.jpg') }}" alt="Зображення 1">
+        <div class="overlay">
+            <div class="hover-text">
+                <p>Виготовлення стандартних та нестандартних технологічних металоконструкцій для промислового і цивільного будівництва</p>
+            </div>
+            <div class="text">
+                <p>Технологічні металоконструкції</p>
+            </div>
+        </div>
+    </div>
+    <div class="booklet-photo-card">
+        <img src="{{ url_for('static', filename='img/brooklet-photo-cards/truba.jpg') }}" alt="Зображення 2">
+        <div class="overlay">
+            <div class="hover-text">
+                <p>Відкриття дільниці з фарбування вентиляційних повітропроводів та фасонних елементів</p>
+            </div>
+            <div class="text">
+                <p>Фарбовані повітропроводи та фасонні елементи</p>
+            </div>
+        </div>
+    </div>
+    <div class="booklet-photo-card">
+        <img src="{{ url_for('static', filename='img/brooklet-photo-cards/Vytyazni-zonty.jpg') }}" alt="Зображення 3">
+        <div class="overlay">
+            <div class="hover-text">
+                <p>Вентиляційні витяжні зонти є ключовими компонентами вентиляційних систем для професійних кухонь, вони використовуються для забезпечення ефективної вентиляції та очищення повітря</p>
+            </div>
+            <div class="text">
+                <p>Витяжні парасолі/зонти</p>
+            </div>
+        </div>
+    </div>
+    <div class="booklet-photo-card">
+        <img src="{{ url_for('static', filename='img/brooklet-photo-cards/ventylyazia.jpg') }}" alt="Зображення 4">
+        <div class="overlay">
+            <div class="hover-text">
+                <p>Вентиляційні та димовивідні системи TEZ виготовляються з високоякісних матеріалів, таких як нержавіюча сталь або оцинкована сталь, що надає їм міцність, стійкість до корозії і тривалий термін служби, що є ключовим фактором якісної системи вентиляції та спрощення монтажу інженерних систем.</p>
+            </div>
+            <div class="text">
+                <p>Вентиляційні та димовивідні системи</p>
+            </div>
+        </div>
+    </div>
+    <div class="booklet-photo-card">
+        <img src="{{ url_for('static', filename='img/brooklet-photo-cards/dymsystemy.jpg') }}" alt="Зображення 5">
+        <div class="overlay">
+            <div class="hover-text">
+                <p>TEZ вирізняється як провідний виробник димохідних систем та компонентів для ефективного виведення диму з різних приміщень. Використовуючи передові технології та високоякісні матеріали, такі як нержавіюча сталь і оцинкована сталь, ми забезпечуємо міцність та стійкість до впливу високих температур та корозії.</p>
+            </div>
+            <div class="text">
+                <p>Димохідні системи</p>
+            </div>
+        </div>
+    </div>
+</div>
+
+<div class="after-footer"></div>
+{% endblock %}
+
+{% block after_footer %}
+<div class="after-footer"></div>
+{% endblock %}

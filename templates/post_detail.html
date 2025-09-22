@@ -1,0 +1,29 @@
+{% extends 'base.html' %}
+
+{% block title %}
+Блог - ТзОВ "ТЕЗ"
+{% endblock %}
+
+{% block body %}
+
+<div class="post-detail-body">
+    <div class="post">
+        {% if post[3] %}
+        <img src="{{ url_for('static', filename='post_photos/' ~ post[3]) }}" alt="Фото поста">
+        {% endif %}
+        <div class="post-title">{{ post[0] }}</div>
+        <div class="post-intro">{{ post[1] }}</div>
+        <div class="post-content">{{ post[2] }}</div>
+        <div class="post-date">{{ post[4].strftime('%Y-%m-%d %H:%M:%S') }}</div>
+    </div>
+</div>
+
+
+
+
+<div class="after-footer"></div>
+{% endblock %}
+
+{% block after_footer %}
+<div class="after-footer"></div>
+{% endblock %}

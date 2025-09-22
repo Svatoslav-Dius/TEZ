@@ -1,0 +1,56 @@
+{% extends 'base.html' %}
+
+{% block title %}
+Блог - ТзОВ "ТЕЗ"
+{% endblock %}
+
+{% block body %}
+
+<!-- <div class="primary-container">
+    <h1 class="primary-title">Блог</h1>
+</div> -->
+
+<!-- <div class="blog-body">
+    <div class="primary-container">
+        <h1 class="primary-title">Блог</h1>
+        <a href="{{ url_for('add_post') }}" class="add-post">Додати пост</a>
+        {% for post in posts %}
+        <div class="post">
+            <div class="post-title">{{ post[1] }}</div>
+            {% if post[4] %}
+            <div class="post-photo">
+                <img src="{{ url_for('static', filename='post_photos/' ~ post[4]) }}" alt="Фото поста">
+            </div>
+            {% endif %}
+            <div class="post-content">{{ post[3] }}</div>
+            <div class="post-date">{{ post[5].strftime('%Y-%m-%d %H:%M:%S') }}</div>
+        </div>
+        {% endfor %}
+    </div>
+</div> -->
+
+<div class="blog-body">
+    <h1 class="primary-title">Блог</h1>
+    <!-- <a href="{{ url_for('add_post') }}" class="add-post">Додати пост</a> -->
+    {% for post in posts %}
+    <div class="post">
+        <img src="{{ url_for('static', filename='post_photos/' ~ post[4]) }}" alt="Фото поста">
+        <div class="post-content">
+            <div class="post-title">{{ post[1] }}</div>
+            <div class="post-intro">{{ post[2] }}</div>
+            <div class="post-date">{{ post[5].strftime('%Y-%m-%d %H:%M:%S') }}</div>
+        </div>
+        <a href="{{ url_for('post_detail', post_id=post[0]) }}" class="post-link"></a>
+    </div>
+    {% endfor %}
+</div>
+
+
+
+
+<div class="after-footer-product"></div>
+{% endblock %}
+
+{% block after_footer %}
+<div class="after-footer"></div>
+{% endblock %}
